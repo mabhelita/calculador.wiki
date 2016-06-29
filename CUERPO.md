@@ -1,0 +1,1 @@
+K TAL COMO VA
